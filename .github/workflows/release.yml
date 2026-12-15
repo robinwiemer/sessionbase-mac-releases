@@ -1,0 +1,34 @@
+name: Taktblatt veröffentlichen
+on:
+  push:
+    branches: [main]
+    paths: [VERSION, Taktblatt.zip, appcast.xml, SHA256SUMS]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: taktblatt-release
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Paket prüfen und als stabile Version veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version="$(cat VERSION)"
+          [[ "$version" =~ ^[0-9]+(\.[0-9]+){1,2}$ ]]
+          sha256sum -c SHA256SUMS
+          grep -Fq "releases/download/v$version/Taktblatt.zip" appcast.xml
+          unzip -tq Taktblatt.zip
+          latest=$(gh release list --exclude-drafts --exclude-pre-releases --limit 1 --json tagName --jq '.[0].tagName // ""')
+          if [[ -n "$latest" ]]; then
+            [[ "$(printf '%s\n' "$latest" "v$version" | sort -V | tail -1)" == "v$version" ]]
+            [[ "$latest" != "v$version" ]] || exit 0
+          fi
+          gh release create "v$version" Taktblatt.zip appcast.xml SHA256SUMS \
+            --target "$GITHUB_SHA" --title "Taktblatt $version" --latest \
+            --notes "Taktblatt für macOS 14 oder neuer, Apple Silicon und Intel. Zum Installieren Taktblatt.zip entpacken und Taktblatt.app nach Programme ziehen."
