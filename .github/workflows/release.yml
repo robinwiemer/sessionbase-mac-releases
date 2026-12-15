@@ -1,8 +1,8 @@
-name: Taktblatt veröffentlichen
+name: SessionBase veröffentlichen
 on:
   push:
     branches: [main]
-    paths: [VERSION, Taktblatt.zip, appcast.xml, SHA256SUMS]
+    paths: [VERSION, SessionBase.zip, appcast.xml, SHA256SUMS]
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,13 +22,13 @@ jobs:
           version="$(cat VERSION)"
           [[ "$version" =~ ^[0-9]+(\.[0-9]+){1,2}$ ]]
           sha256sum -c SHA256SUMS
-          grep -Fq "releases/download/v$version/Taktblatt.zip" appcast.xml
-          unzip -tq Taktblatt.zip
+          grep -Fq "releases/download/v$version/SessionBase.zip" appcast.xml
+          unzip -tq SessionBase.zip
           latest=$(gh release list --exclude-drafts --exclude-pre-releases --limit 1 --json tagName --jq '.[0].tagName // ""')
           if [[ -n "$latest" ]]; then
             [[ "$(printf '%s\n' "$latest" "v$version" | sort -V | tail -1)" == "v$version" ]]
             [[ "$latest" != "v$version" ]] || exit 0
           fi
-          gh release create "v$version" Taktblatt.zip appcast.xml SHA256SUMS \
-            --target "$GITHUB_SHA" --title "Taktblatt $version" --latest \
-            --notes "Taktblatt für macOS 14 oder neuer, Apple Silicon und Intel. Zum Installieren Taktblatt.zip entpacken und Taktblatt.app nach Programme ziehen."
+          gh release create "v$version" SessionBase.zip appcast.xml SHA256SUMS \
+            --target "$GITHUB_SHA" --title "SessionBase $version" --latest \
+            --notes "SessionBase für macOS 14 oder neuer, Apple Silicon und Intel. Zum Installieren SessionBase.zip entpacken und SessionBase.app nach Programme ziehen."
