@@ -1,6 +1,6 @@
 # SessionBase
 
-[**Aktuelle Version herunterladen**](https://github.com/robinwiemer/taktblatt-releases/releases/latest/download/SessionBase.zip)
+[**Aktuelle Version herunterladen**](https://github.com/robinwiemer/sessionbase-mac-releases/releases/latest/download/SessionBase.zip)
 
 Mit SessionBase planst du Aufgaben und erfasst deine Arbeitszeit direkt auf dem Mac. Die App unterstützt Macs mit Apple Silicon oder Intel ab macOS 14 und benötigt ein SessionBase-Teamkonto.
 
@@ -10,4 +10,4 @@ Mit SessionBase planst du Aufgaben und erfasst deine Arbeitszeit direkt auf dem 
 
 Die Update-Pakete und der Update-Feed sind mit EdDSA signiert. Version 2.3 ist nicht von Apple notarisiert. Beim ersten Öffnen kann macOS die App blockieren.
 
-Unter [Releases](https://github.com/robinwiemer/taktblatt-releases/releases) stehen auch die SHA-256-Prüfsummen bereit. Dieses Repository enthält die fertige App und die Dateien für deren Verteilung.
+Unter [Releases](https://github.com/robinwiemer/sessionbase-mac-releases/releases) stehen auch die SHA-256-Prüfsummen bereit. Dieses Repository enthält die fertige App und die Dateien für deren Verteilung.
