@@ -8,6 +8,8 @@ Mit SessionBase planst du Aufgaben und erfasst deine Arbeitszeit direkt auf dem 
 2. SessionBase öffnen, die Adresse der eigenen SessionBase-Instanz angeben und im Browser anmelden.
 3. Für neue Versionen im App-Menü **SessionBase → Auf Updates prüfen …** wählen.
 
-Die Update-Pakete und der Update-Feed sind mit EdDSA signiert. Version 2.3 ist nicht von Apple notarisiert. Beim ersten Öffnen kann macOS die App blockieren.
+Version 0.2.3 (Build 9) korrigiert die Versionsanzeige. Wer noch 2.3 (Build 8) sieht, kann das Update über das App-Menü installieren.
+
+Die Update-Pakete und der Update-Feed sind mit EdDSA signiert. Die App ist nicht von Apple notarisiert. Beim ersten Öffnen kann macOS die App blockieren.
 
 Unter [Releases](https://github.com/robinwiemer/sessionbase-mac-releases/releases) stehen auch die SHA-256-Prüfsummen bereit. Dieses Repository enthält die fertige App und die Dateien für deren Verteilung.

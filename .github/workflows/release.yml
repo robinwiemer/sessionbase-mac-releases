@@ -25,8 +25,11 @@ jobs:
           grep -Fq "releases/download/v$version/SessionBase.zip" appcast.xml
           unzip -tq SessionBase.zip
           latest=$(gh release list --exclude-drafts --exclude-pre-releases --limit 1 --json tagName --jq '.[0].tagName // ""')
-          if [[ -n "$latest" ]]; then
-            [[ "$(printf '%s\n' "$latest" "v$version" | sort -V | tail -1)" == "v$version" ]]
+          # Einmalige Korrektur der sichtbaren Version. Sparkle wechselt von Build 8 auf 9.
+          if [[ "$latest" == "v2.3" && "$version" == "0.2.3" ]]; then
+            grep -Fq '<sparkle:version>9</sparkle:version>' appcast.xml
+          elif [[ -n "$latest" ]]; then
+            [[ "$(printf '%s\n' "$latest" "v$version" | sort -V | tail -1)" == "v$version" ]] || exit 1
             [[ "$latest" != "v$version" ]] || exit 0
           fi
           gh release create "v$version" SessionBase.zip appcast.xml SHA256SUMS \

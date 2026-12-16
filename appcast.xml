@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>SessionBase</title>
         <sparkle:bundleIdentifier>de.taktblatt.mac</sparkle:bundleIdentifier>
         <item>
-            <title>2.3</title>
-            <pubDate>Tue, 15 Dec 2026 21:27:52 +0100</pubDate>
-            <sparkle:version>8</sparkle:version>
-            <sparkle:shortVersionString>2.3</sparkle:shortVersionString>
+            <title>0.2.3</title>
+            <pubDate>Tue, 15 Dec 2026 22:45:26 +0100</pubDate>
+            <sparkle:version>9</sparkle:version>
+            <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/robinwiemer/taktblatt-releases/releases/download/v2.3/SessionBase.zip" length="3422874" type="application/octet-stream" sparkle:edSignature="Y05yLRL11MhRSiLIYVd2UzPzo1wSchS9mL52GrvpL34vtmSpWRgSADibiybMW9fUdCwS7YRhn1+BOE+OVSEzAQ=="></enclosure>
+            <enclosure url="https://github.com/robinwiemer/sessionbase-mac-releases/releases/download/v0.2.3/SessionBase.zip" length="3422882" type="application/octet-stream" sparkle:edSignature="xR9oZRJ0Sq4D/jS33dPtQc2JEx7Axdl3ngtYanV8/4JuiCV8nGaDYdwybRBz8lTrzTGjv4uNz1TnktM+b5t1CQ=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: k6aYyFJkWoqWubG7G98wt/JUxQgnYR7slpxPR6IGKo4Ci92KUrsZoYYf9+FmFtzscaK0iTYUhSZz+Ol3Ml7qDg==
-length: 1126
+edSignature: sKonNcnAkHdrQzNhPMjCuD+qC+VXuUy16qTJDESnTmK24uEWDC82GsgbNg6TvArsFR+4L6B4bwjaZzun2xwwAA==
+length: 1138
 -->
