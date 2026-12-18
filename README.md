@@ -8,7 +8,7 @@ Mit SessionBase planst du Aufgaben und erfasst deine Arbeitszeit direkt auf dem 
 2. SessionBase öffnen, die Adresse der eigenen SessionBase-Instanz angeben und im Browser anmelden.
 3. Für neue Versionen im App-Menü **SessionBase → Auf Updates prüfen …** wählen.
 
-Version 0.2.5 (Build 11) behebt einen Fehler beim Ziehen von Aufgaben in **Heute**, **Tagesplan** und **Eingang**. Du kannst Karten während einer Aktualisierung greifen und direkt nach dem Ablegen erneut verschieben. SessionBase speichert die Änderungen der Reihe nach.
+Version 0.2.6 (Build 12) zeigt im **Tagesplan** links die feste **To-do-Liste**. Dort findest du alle Aufgaben aus dem bisherigen Eingang. Ziehe eine Aufgabe nach rechts auf einen Tag oder zurück in die To-do-Liste. Mit den Pfeilen wechselst du tageweise, mit dem Datumsfeld springst du direkt zum gewünschten Tag.
 
 Die Update-Pakete und der Update-Feed sind mit EdDSA signiert. Die App ist nicht von Apple notarisiert. Beim ersten Öffnen kann macOS die App blockieren.
 
