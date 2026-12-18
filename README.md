@@ -8,7 +8,7 @@ Mit SessionBase planst du Aufgaben und erfasst deine Arbeitszeit direkt auf dem 
 2. SessionBase öffnen, die Adresse der eigenen SessionBase-Instanz angeben und im Browser anmelden.
 3. Für neue Versionen im App-Menü **SessionBase → Auf Updates prüfen …** wählen.
 
-Version 0.2.4 (Build 10) zeigt in der Auswertung die Gesamtzeit, den Tagesdurchschnitt und die Anteile für Questzeit und Sonstiges. Das Wochenziel gilt für alle Quests zusammen und zeigt den Fortschritt in Prozent. Erledigte Aufgaben lassen sich ohne geplante Uhrzeit auf „Ohne Quest“ umstellen. Die Zeitbuchungen bleiben erhalten.
+Version 0.2.5 (Build 11) behebt einen Fehler beim Ziehen von Aufgaben in **Heute**, **Tagesplan** und **Eingang**. Du kannst Karten während einer Aktualisierung greifen und direkt nach dem Ablegen erneut verschieben. SessionBase speichert die Änderungen der Reihe nach.
 
 Die Update-Pakete und der Update-Feed sind mit EdDSA signiert. Die App ist nicht von Apple notarisiert. Beim ersten Öffnen kann macOS die App blockieren.
 
